@@ -1,0 +1,18 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    level: 6
+    phpVersion: 80300
+    paths:
+        - src
+        - config
+    ignoreErrors:
+        # Larastan can't see views registered under the package's view namespace.
+        -
+            identifier: argument.type
+            message: '#expects view-string(\|null)?, string given#'
+            paths:
+                - src/Filament/Resources/Reports/Schemas/ReportForm.php
+                - src/Exports/ReportExporter.php
+                - src/Mail/ScheduledReportMail.php
