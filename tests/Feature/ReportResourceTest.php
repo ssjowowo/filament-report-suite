@@ -157,8 +157,8 @@ it('does not show other users\' reports', function (string $page): void {
 
     livewire($page, ['record' => $report->getRouteKey()])->assertNotFound();
 })->with([
-    RunReport::class,
-    EditReport::class,
+    'run page' => [RunReport::class],
+    'edit page' => [EditReport::class],
 ]);
 
 it('fills the report form from the saved report and saves changes', function (): void {

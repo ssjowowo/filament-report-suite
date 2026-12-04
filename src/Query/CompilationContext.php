@@ -581,7 +581,7 @@ final class CompilationContext
     }
 
     /**
-     * @return Expression<literal-string|int|float>
+     * @return Expression<*>
      */
     protected function selectAs(string $sql, string $alias): Expression
     {
@@ -671,7 +671,7 @@ final class CompilationContext
     }
 
     /**
-     * @param  string|Expression<literal-string|int|float>  $column
+     * @param  string|Expression<*>  $column
      * @param  array{0: mixed, 1: mixed}  $range
      */
     protected function applyBetween(QueryBuilder $query, string|Expression $column, array $range, bool $temporal, string $boolean): void
