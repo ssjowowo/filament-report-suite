@@ -18,7 +18,7 @@ class ScheduleInfolist
             Section::make()
                 ->schema([
                     TextEntry::make('report.name')
-                        ->label(__('filament-report-suite::reports.resource.label'))
+                        ->label(__('filament-report-suite::reports.schedules.sections.report'))
                         ->state(fn (ReportSchedule $record): string => $record->report->displayName())
                         ->url(fn (ReportSchedule $record): string => ReportResource::getUrl('run', ['record' => $record->report])),
                     TextEntry::make('frequency')

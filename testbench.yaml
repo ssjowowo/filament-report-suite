@@ -1,0 +1,31 @@
+laravel: '@testbench'
+
+env:
+  - APP_NAME="Acme Sales"
+  - APP_KEY=base64:zKuWm3Lb7CI7kA9ld5PflhFzTkF/4uy0yt8ag7bmuqY=
+  - APP_DEBUG=true
+  - DB_CONNECTION=sqlite
+  - SESSION_DRIVER=file
+  - CACHE_STORE=file
+  - QUEUE_CONNECTION=sync
+
+providers:
+  - Workbench\App\Providers\WorkbenchPanelProvider
+
+migrations:
+  - workbench/database/migrations
+
+workbench:
+  start: /admin
+  install: true
+  discovers:
+    web: false
+  build:
+    - asset-publish
+    - create-sqlite-db
+    - db-wipe
+    - migrate-fresh:
+        --seed: true
+        --seeder: Workbench\Database\Seeders\DatabaseSeeder
+  assets:
+    - laravel-assets

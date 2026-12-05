@@ -44,6 +44,9 @@ class TestCase extends Orchestra
     {
         $app['config']->set('app.key', 'base64:'.base64_encode(str_repeat('a', 32)));
         $app['config']->set('database.default', 'testing');
+        $app['config']->set('queue.default', 'sync');
+        $app['config']->set('cache.default', 'array');
+        $app['config']->set('session.driver', 'array');
         $app['config']->set('auth.providers.users.model', User::class);
         $app['config']->set('filament-report-suite.sharing.role_model', Role::class);
     }

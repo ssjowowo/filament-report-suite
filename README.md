@@ -2,6 +2,11 @@
 
 A report builder for [Filament](https://filamentphp.com) 5. Users build reports from your panel's resources on a single page, with a live preview beside the settings. They can save them, chart them, put them on dashboards, share them and schedule them, and they only ever see the records and fields their own permissions allow.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/builder-dark.png">
+  <img alt="The report builder: settings on the left, a live preview on the right" src="https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/builder.png">
+</picture>
+
 ## Features
 
 - **Report builder:** every setting on one page: details, layout, filters, sorting, calculated fields and presentation, with a live preview beside them that updates as you go.
@@ -24,6 +29,16 @@ A report builder for [Filament](https://filamentphp.com) 5. Users build reports 
   - Optional alerts, so a report is sent only when its row count or a total meets a condition.
   - Every run is archived for download.
 - **Translations:** English, Bulgarian, Czech, Dutch, French, German, Greek, Italian, Polish, Portuguese (Brazil), Romanian, Russian, Spanish and Ukrainian. Field labels go through your app's JSON translations.
+
+## Screenshots
+
+| | |
+|---|---|
+| **Charts:** any summary or pivot as a bar, line, pie or doughnut chart. ![A bar chart of monthly revenue](https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/chart.png) | **Pivot tables:** one field's values become columns, with totals. ![Revenue by country and quarter](https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/pivot.png) |
+| **Tables:** calculated fields, number formats, totals and conditional colours. ![Discounted orders with calculated discount rates](https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/table.png) | **Formula editor:** fields by name, ready-made formulas and live sample values. ![Editing a calculated field](https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/formula.png) |
+| **Dashboards:** reports as charts, tables or totals. ![A sales dashboard](https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/dashboard.png) | **Schedules:** deliver a report by email, notification, webhook or Slack. ![Editing a schedule](https://raw.githubusercontent.com/ssjowowo/filament-report-suite/main/art/schedule.png) |
+
+The screenshots use fake data from the demo app in `workbench/`. See [Testing](#testing) to run it.
 
 ## Requirements
 
@@ -258,6 +273,8 @@ composer test      # Pest
 composer analyse   # Larastan
 composer format    # Pint
 ```
+
+To try the plugin in a browser, `composer serve` builds a demo panel with fake sales data and serves it at http://127.0.0.1:8000/admin. Log in as `demo@example.com` with the password `password`.
 
 ## Security
 

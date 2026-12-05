@@ -7,6 +7,8 @@ parameters:
     paths:
         - src
         - config
+    # Whether Larastan sees the package's views depends on whether the workbench app is discovered.
+    reportUnmatchedIgnoredErrors: false
     ignoreErrors:
         # Larastan can't see views registered under the package's view namespace.
         -

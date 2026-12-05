@@ -189,3 +189,10 @@ it('renders the schedule pages in Greek', function (): void {
 
     expect(ScheduleResource::getNavigationGroup())->toBe('Αναφορές');
 });
+
+it('labels the report pickers with a capitalised name', function (): void {
+    $schedule = scheduleFor($this->user, $this->report);
+
+    livewire(CreateSchedule::class)->assertSee('Report')->assertDontSee('>report<', false);
+    livewire(ViewSchedule::class, ['record' => $schedule->getRouteKey()])->assertSee('Report')->assertDontSee('>report<', false);
+});

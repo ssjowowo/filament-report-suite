@@ -45,7 +45,7 @@ class ScheduleForm
             Section::make(__('filament-report-suite::reports.schedules.sections.report'))
                 ->schema([
                     Select::make('report_id')
-                        ->label(__('filament-report-suite::reports.resource.label'))
+                        ->label(__('filament-report-suite::reports.schedules.sections.report'))
                         ->options(fn (): array => VisibleReports::options())
                         ->in(fn (): array => array_keys(VisibleReports::all()))
                         ->searchable()

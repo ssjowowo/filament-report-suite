@@ -34,7 +34,7 @@ class DashboardForm
                 ->label(__('filament-report-suite::reports.dashboards.widgets'))
                 ->schema([
                     Select::make('report_id')
-                        ->label(__('filament-report-suite::reports.resource.label'))
+                        ->label(__('filament-report-suite::reports.schedules.sections.report'))
                         ->options(fn (): array => array_map(fn (Report $report): string => $report->displayName(), static::reports()))
                         ->in(fn (): array => array_keys(static::reports()))
                         ->searchable()
