@@ -49,6 +49,37 @@ The screenshots use fake data from the demo app in `workbench/`. See [Testing](#
 
 ## Installation
 
+Filament Report Suite is a paid plugin. When you buy a license, you get access to a private Composer repository. The customer portal shows these steps with your own email address and license key filled in.
+
+Add the repository to your project:
+
+```bash
+composer config repositories.ssjowowo composer https://ssjowowo.privato.pub/composer
+```
+
+Or add it to your `composer.json` by hand:
+
+```json
+{
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://ssjowowo.privato.pub/composer"
+        }
+    ]
+}
+```
+
+Give Composer your credentials. Use the email address and license key from the customer portal:
+
+```bash
+composer config --auth http-basic.ssjowowo.privato.pub "<EMAIL>" "<KEY>"
+```
+
+This stores them in your project's `auth.json`. Keep that file out of version control. On CI and deployment servers, set the `COMPOSER_AUTH` environment variable instead.
+
+Install the package:
+
 ```bash
 composer require ssjowowo/filament-report-suite
 ```
@@ -282,4 +313,4 @@ If you find a security issue, please report it privately through GitHub's securi
 
 ## License
 
-MIT. See [LICENSE.md](LICENSE.md).
+Filament Report Suite is commercial software. You need a paid license to use it. See [LICENSE.md](LICENSE.md).
