@@ -2,6 +2,14 @@
 
 All notable changes to `filament-report-suite` are documented in this file.
 
+## 1.0.1 - 2026-12-08
+
+No code changes.
+
+- Added a security policy (`SECURITY.md`) with private vulnerability reporting.
+- Pinned the GitHub Actions used in CI to commit SHAs and added Dependabot for Composer and GitHub Actions updates.
+- Added a banner image for the plugin listing.
+
 ## 1.0.0 - 2026-12-05
 
 First release.
